@@ -68,6 +68,24 @@
 
 ---
 
+## 🌐 Exius — my projects hub
+
+> **Juv** — a programming language that's easy to learn, by @fjjjuv: Python-like syntax, very fast programs, understands your existing Python/JavaScript/C code, and builds real apps for Windows, Linux, Android, iOS and macOS. Open source Apache-2.0. All my projects live on **exiuslab.com**.
+
+<div align="center">
+  <a href="https://github.com/fjjjuv/juv">
+    <img width="420" src="https://github-stats-extended.vercel.app/api/pin/?username=fjjjuv&repo=juv&theme=tokyonight&hide_border=true&show_owner=true&description_lines_count=2&v=2026121318" alt="juv repo card" />
+  </a>
+</div>
+
+<p align="center">
+  <a href="https://juv.exiuslab.com">juv.exiuslab.com</a> ·
+  <a href="https://github.com/fjjjuv/juv">GitHub</a> ·
+  <a href="https://exiuslab.com">exiuslab.com</a>
+</p>
+
+---
+
 ## 📐 PDF protocols for AI agents
 
 > Three open specifications for reliable AI-driven PDF editing — v1.0 · Apache-2.0.
@@ -173,6 +191,9 @@
   [![DEV.to](https://img.shields.io/badge/DEV.to-fjjjuv-0A0A0A?style=for-the-badge&logo=devdotto&logoColor=white&v=2026121308)](https://dev.to/fjjjuv)
   <a href="https://fjjjuv.github.io/Mon-porte-folio/#profil" target="_blank">
     <img src="https://img.shields.io/badge/Mon_Porte-folio-1e90ff?style=for-the-badge&logo=github&logoColor=white&v=2026121308" alt="Mon Porte-folio GitHub">
+  </a>
+  <a href="https://exiuslab.com" target="_blank">
+    <img src="https://img.shields.io/badge/Exius-exiuslab.com-00D1FF?style=for-the-badge&logo=vercel&logoColor=white&v=2026121318" alt="Exius — exiuslab.com">
   </a>
   <br>
   <img src="https://capsule-render.vercel.app/api?type=waving&color=00D1FF&height=100&section=footer&v=2026121308" />

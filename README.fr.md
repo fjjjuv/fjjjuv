@@ -81,7 +81,7 @@
 <p align="center">
   <a href="https://juv.exiuslab.com">juv.exiuslab.com</a> ·
   <a href="https://github.com/fjjjuv/juv">GitHub</a> ·
-  <a href="https://exiuslab.com">exiuslab.com</a>
+  <b><a href="https://exiuslab.com">exiuslab.com — site officiel</a></b>
 </p>
 
 ---
@@ -193,8 +193,10 @@
     <img src="https://img.shields.io/badge/Mon_Porte-folio-1e90ff?style=for-the-badge&logo=github&logoColor=white&v=2026110218" alt="Mon Porte-folio GitHub">
   </a>
   <a href="https://exiuslab.com" target="_blank">
-    <img src="https://img.shields.io/badge/Exius-exiuslab.com-00D1FF?style=for-the-badge&logo=vercel&logoColor=white&v=2026121318" alt="Exius — exiuslab.com">
+    <img src="https://img.shields.io/badge/Exius-Site_officiel-00D1FF?style=for-the-badge&logo=vercel&logoColor=white&v=2026121318" alt="Exius — site officiel">
   </a>
+  <br>
+  <sub>Portfolio perso — le site officiel Exius est <a href="https://exiuslab.com" target="_blank">exiuslab.com</a></sub>
   <br>
   <img src="https://capsule-render.vercel.app/api?type=waving&color=00D1FF&height=100&section=footer&v=2026110218" />
 </div>
